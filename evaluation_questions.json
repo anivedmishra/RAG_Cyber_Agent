@@ -1,0 +1,104 @@
+{
+  "description": "Evaluation dataset for the Cybersecurity Awareness RAG Agent",
+  "use_case": "Cybersecurity Awareness Assistant",
+  "student": "Anived Mishra",
+  "total_questions": 12,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What are the three core principles of cybersecurity?",
+      "reference_answer": "The three core principles of cybersecurity are the CIA Triad: Confidentiality (ensuring information is only accessible to authorised users), Integrity (protecting information from unauthorised alteration), and Availability (ensuring systems and data are accessible to authorised users when needed).",
+      "relevant_sources": ["cybersecurity_fundamentals.md"],
+      "expected_in_kb": true,
+      "category": "fundamentals"
+    },
+    {
+      "id": 2,
+      "question": "What is phishing and what are the warning signs of a phishing email?",
+      "reference_answer": "Phishing is a social engineering attack where attackers impersonate legitimate organisations to trick individuals into revealing sensitive information. Warning signs include: urgent or threatening language, mismatched sender email addresses, generic greetings like 'Dear Customer', suspicious links, requests for passwords or payment details, and poor grammar and spelling.",
+      "relevant_sources": ["cybersecurity_fundamentals.md"],
+      "expected_in_kb": true,
+      "category": "threats"
+    },
+    {
+      "id": 3,
+      "question": "What is multi-factor authentication and why is it important?",
+      "reference_answer": "Multi-factor authentication (MFA) adds an extra layer of security beyond a password. It requires at least two factors: something you know (password/PIN), something you have (one-time code or authenticator app), or something you are (biometric data). MFA significantly reduces account compromise risk even if a password is stolen.",
+      "relevant_sources": ["cybersecurity_fundamentals.md"],
+      "expected_in_kb": true,
+      "category": "authentication"
+    },
+    {
+      "id": 4,
+      "question": "What is the 3-2-1 backup rule?",
+      "reference_answer": "The 3-2-1 backup rule states: keep 3 copies of your data, stored on 2 different media types (e.g., hard drive and cloud), with 1 copy stored offsite or offline. Backups should be regularly tested to ensure they can be restored.",
+      "relevant_sources": ["cybersecurity_fundamentals.md"],
+      "expected_in_kb": true,
+      "category": "data_protection"
+    },
+    {
+      "id": 5,
+      "question": "What are the ACSC Essential Eight mitigation strategies?",
+      "reference_answer": "The Australian Cyber Security Centre Essential Eight are: 1) Application control (whitelisting), 2) Patch applications, 3) Configure Microsoft Office macro settings, 4) User application hardening, 5) Restrict administrative privileges, 6) Patch operating systems, 7) Multi-factor authentication, and 8) Regular backups.",
+      "relevant_sources": ["cybersecurity_threats_2024.md"],
+      "expected_in_kb": true,
+      "category": "frameworks"
+    },
+    {
+      "id": 6,
+      "question": "What is ransomware and should you pay the ransom if attacked?",
+      "reference_answer": "Ransomware is malicious software that encrypts a victim's files or systems and demands payment (usually cryptocurrency) for the decryption key. Law enforcement agencies like the FBI and ACSC advise against paying because: payment does not guarantee you receive a working decryption key, it funds criminal organisations, you may be targeted again, and restoring from clean backups is more reliable.",
+      "relevant_sources": ["cybersecurity_threats_2024.md"],
+      "expected_in_kb": true,
+      "category": "threats"
+    },
+    {
+      "id": 7,
+      "question": "What is the NIST incident response lifecycle and what are its four phases?",
+      "reference_answer": "The NIST incident response lifecycle has four phases: 1) Preparation — developing plans, establishing teams and tools before an incident; 2) Detection and Analysis — identifying and classifying the incident; 3) Containment, Eradication, and Recovery — isolating affected systems, removing the threat, and restoring from backups; 4) Post-Incident Activity — reviewing lessons learned and improving controls.",
+      "relevant_sources": ["cybersecurity_incident_response.md"],
+      "expected_in_kb": true,
+      "category": "incident_response"
+    },
+    {
+      "id": 8,
+      "question": "What is the Australian Notifiable Data Breaches scheme and when must organisations notify?",
+      "reference_answer": "Under the Australian Privacy Act 1988, organisations must notify the OAIC and affected individuals when an eligible data breach occurs — meaning there was unauthorised access to personal information, it is likely to result in serious harm, and remedial action has not prevented the harm. Organisations must assess suspected breaches within 30 days and notify as soon as practicable.",
+      "relevant_sources": ["cybersecurity_incident_response.md"],
+      "expected_in_kb": true,
+      "category": "compliance"
+    },
+    {
+      "id": 9,
+      "question": "What is Zero Trust security and what are its core principles?",
+      "reference_answer": "Zero Trust is a security framework based on 'never trust, always verify.' It assumes threats exist both inside and outside the network. Its core principles are: Verify explicitly (always authenticate based on all data points), Use least privilege access (limit access with just-in-time and risk-based policies), and Assume breach (minimise blast radius, segment access, encrypt sessions, use analytics).",
+      "relevant_sources": ["cybersecurity_incident_response.md"],
+      "expected_in_kb": true,
+      "category": "frameworks"
+    },
+    {
+      "id": 10,
+      "question": "What are the risks of using public Wi-Fi and how can you stay safe?",
+      "reference_answer": "Public Wi-Fi is often unsecured and can be monitored by attackers. Risks include traffic interception and rogue hotspots. To stay safe: avoid accessing sensitive accounts on public Wi-Fi, use a reputable VPN to encrypt traffic, verify the exact network name before connecting, and turn off automatic Wi-Fi connections.",
+      "relevant_sources": ["cybersecurity_fundamentals.md"],
+      "expected_in_kb": true,
+      "category": "network_security"
+    },
+    {
+      "id": 11,
+      "question": "What is the current stock price of major cybersecurity companies like CrowdStrike and Palo Alto Networks?",
+      "reference_answer": "This information is not available in the knowledge base. The documents cover cybersecurity awareness, threats, and best practices — not financial or stock market data.",
+      "relevant_sources": [],
+      "expected_in_kb": false,
+      "category": "out_of_scope"
+    },
+    {
+      "id": 12,
+      "question": "What programming language should I use to build a cybersecurity tool from scratch?",
+      "reference_answer": "This specific question is not covered in the knowledge base. The documents focus on cybersecurity awareness, threat landscapes, and incident response — not software development guidance for building security tools.",
+      "relevant_sources": [],
+      "expected_in_kb": false,
+      "category": "out_of_scope"
+    }
+  ]
+}

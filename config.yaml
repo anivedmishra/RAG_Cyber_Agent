@@ -1,0 +1,42 @@
+chunking:
+  chunk_size: 1000
+  chunk_overlap: 200
+  separator: "\n\n"
+
+embeddings:
+  # OLD model: all-MiniLM-L6-v2 (384 dims, fast but lower quality)
+  # NEW model: all-mpnet-base-v2 (768 dims, better semantic understanding)
+  model_name: "all-mpnet-base-v2"
+  dimension: 768
+
+vectordb:
+  type: "chromadb"
+  persist_directory: "./vectorstore"
+  collection_name: "cybersecurity_docs"
+
+retrieval:
+  top_k: 5
+  similarity_threshold: 0.7
+
+llm:
+  provider: "openai"
+  model: "gpt-4.1-mini"
+  temperature: 0.0
+
+evaluation:
+  # Search evaluation thresholds
+  search:
+    mrr_threshold: 0.3
+    precision_threshold: 0.3
+    f1_threshold: 0.25
+  # Answer evaluation thresholds
+  answer:
+    rouge1_threshold: 0.25
+    grounding_threshold: 0.5
+    fp_threshold: 0.5
+  # Retry config
+  max_retries: 2
+
+app:
+  log_level: "INFO"
+  interactive_mode: true
